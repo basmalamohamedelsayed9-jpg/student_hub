@@ -1,6 +1,6 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,7 +12,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <!-- CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
@@ -48,11 +48,7 @@
 
                 <div class="form-group">
                     <label for="subject">Subject</label>
-                    <input
-                        type="text"
-                        id="subject"
-                        placeholder="e.g. Math"
-                    >
+                    <input type="text" id="subject" placeholder="e.g. Math">
                 </div>
 
                 <div class="form-group">
@@ -90,6 +86,8 @@
                 </button>
 
             </form>
+            <!-- additional ideas -->
+            <p class="message"></p>
 
 
             <!-- Weekly Timetable -->
@@ -110,51 +108,51 @@
 
                         <tr>
                             <th>Saturday</th>
-                            <td class="lecture">Data Structures (L)</td>
-                            <td class="section">Data Structures (S)</td>
-                            <td class="empty">—</td>
+                            <td class=""></td>
+                            <td class=""></td>
+                            <td class=""></td>
                         </tr>
 
                         <tr>
                             <th>Sunday</th>
-                            <td class="lecture">Math (L)</td>
-                            <td class="section">Math (S)</td>
-                            <td class="empty">—</td>
+                            <td class=""></td>
+                            <td class=" "></td>
+                            <td class=" "></td>
                         </tr>
 
                         <tr>
                             <th>Monday</th>
-                            <td class="lecture">Web Dev (L)</td>
-                            <td class="section">Web Dev (S)</td>
-                            <td class="lecture">CS50 (L)</td>
+                            <td class=""></td>
+                            <td class=""></td>
+                            <td class=""></td>
                         </tr>
 
                         <tr>
                             <th>Tuesday</th>
-                            <td class="empty">—</td>
-                            <td class="lecture">Database (L)</td>
-                            <td class="section">Database (S)</td>
+                            <td class=""></td>
+                            <td class=""></td>
+                            <td class=""></td>
                         </tr>
 
                         <tr>
                             <th>Wednesday</th>
-                            <td class="section">OOP (S)</td>
-                            <td class="section">English (S)</td>
-                            <td class="section">CS50 (S)</td>
+                            <td class=""></td>
+                            <td class=""></td>
+                            <td class=""></td>
                         </tr>
 
                         <tr>
                             <th>Thursday</th>
-                            <td class="lecture">English (L)</td>
-                            <td class="empty">—</td>
-                            <td class="empty">—</td>
+                            <td class=""></td>
+                            <td class=""></td>
+                            <td class=""></td>
                         </tr>
 
                         <tr>
                             <th>Friday</th>
-                            <td class="empty">—</td>
-                            <td class="empty">—</td>
-                            <td class="empty">—</td>
+                            <td class=""></td>
+                            <td class=""></td>
+                            <td class=""></td>
                         </tr>
 
                     </tbody>
@@ -165,9 +163,9 @@
 
             <!-- Schedule Legend -->
             <div class="legend">
-                <span class="lecture">Lecture (L)</span>
-                <span class="section">Section (S)</span>
-                <span class="empty-text">— empty = free</span>
+                <span class="">Lecture (L)</span>
+                <span class="">Section (S)</span>
+                <span class="">— empty = free</span>
             </div>
 
         </section>
@@ -182,19 +180,12 @@
 
                 <div class="form-group">
                     <label for="assignment-title">Title</label>
-                    <input
-                        type="text"
-                        id="assignment-title"
-                        placeholder="e.g. CS50 Problem Set"
-                    >
+                    <input type="text" id="assignment-title" placeholder="e.g. CS50 Problem Set">
                 </div>
 
                 <div class="form-group">
                     <label for="due-date">Due Date</label>
-                    <input
-                        type="date"
-                        id="due-date"
-                    >
+                    <input type="date" id="due-date">
                 </div>
 
                 <button type="submit" class="btn">
@@ -208,10 +199,10 @@
             <div class="assignments-list">
 
                 <div class="assignment-item">
-                    <span>CS50 Problem Set 3</span>
-                    <span class="deadline urgent">2 days left</span>
+                    <span></span>
+                    <span >2 days left</span>
                 </div>
-
+<!-- 
                 <div class="assignment-item">
                     <span>Database Report</span>
                     <span class="deadline warning">6 days left</span>
@@ -220,7 +211,7 @@
                 <div class="assignment-item">
                     <span>JS Elzero Task</span>
                     <span class="deadline safe">12 days left</span>
-                </div>
+                </div> -->
 
             </div>
 
@@ -281,10 +272,7 @@
 
                     <div class="form-group">
                         <label for="note-content">Your Note</label>
-                        <textarea
-                            id="note-content"
-                            placeholder="Write your note here..."
-                        ></textarea>
+                        <textarea id="note-content" placeholder="Write your note here..."></textarea>
                     </div>
 
                     <button type="submit" class="btn">
@@ -320,7 +308,9 @@
 
 
     <!-- JavaScript -->
-    <script src="script.js"></script>
+    <script src="app.js"></script>
+    <script src="app2.js"></script>
 
 </body>
+
 </html>

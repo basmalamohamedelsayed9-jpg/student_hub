@@ -1,0 +1,491 @@
+
+/* =========================
+   1. Global Styles
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #6C5CE7;
+    --secondary-color: #00B8A9;
+    --background-color: #F5F3FF;
+    --white-color: #FFFFFF;
+    --text-color: #222222;
+    --gray-color: #888888;
+    --light-gray: #F0EFF4;
+    --border-radius: 16px;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+h2 {
+    color: var(--primary-color);
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   2. Header
+========================= */
+
+.header {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: 18px 0;
+}
+
+.header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.navbar {
+    display: flex;
+    gap: 25px;
+}
+
+.navbar a {
+    color: var(--white-color);
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    opacity: 0.75;
+}
+
+
+/* =========================
+   3. Main Layout & Cards
+========================= */
+
+main.container {
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.card {
+    background-color: var(--white-color);
+    padding: 25px;
+    border-radius: var(--border-radius);
+    margin-bottom: 25px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+
+/* =========================
+   4. Forms
+========================= */
+
+.schedule-form,
+.assignment-form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.form-group label {
+    color: #555555;
+    font-size: 15px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #CCCCCC;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 15px;
+    outline: none;
+    background-color: var(--white-color);
+    transition: 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(108, 92, 231, 0.12);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+
+/* =========================
+   5. Buttons
+========================= */
+
+.btn {
+    grid-column: 1 / -1;
+    padding: 14px;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    border: none;
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #5846D6;
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   6. Schedule Table
+========================= */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.schedule-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 5px;
+    text-align: center;
+}
+
+.schedule-table th {
+    padding: 10px;
+    font-size: 15px;
+}
+
+.schedule-table thead th {
+    color: var(--primary-color);
+    font-size: 17px;
+}
+
+.schedule-table tbody th {
+    text-align: left;
+    white-space: nowrap;
+}
+
+.schedule-table td {
+    padding: 15px 8px;
+    border-radius: 9px;
+    color: var(--white-color);
+    font-size: 14px;
+    font-weight: 600;
+    min-width: 120px;
+}
+.schedule-table td {
+       background-color: #F0EFF4;
+    color: #AAAAAA;
+    min-width: 120px;
+    padding: 3px;
+}
+.schedule-table td .lecture,
+.schedule-table td .section {
+    padding: 15px 8px;
+    border-radius: 9px;
+    min-height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    font-weight: 600;
+    color: white;
+}
+
+.lecture {
+    background-color: var(--primary-color);
+   
+}
+
+.section {
+    background-color: var(--secondary-color);
+   
+}
+
+.empty {
+    background-color: var(--light-gray);
+    color: #AAAAAA !important;
+    font-weight: 400 !important;
+}
+/* delete btn */
+.delete-btn {
+    background: transparent;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.legend {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.legend span {
+    padding: 3px 10px;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+.legend .empty-text {
+    color: var(--gray-color);
+    background: none;
+}
+
+
+/* =========================
+   7. Assignments
+========================= */
+
+.assignments-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.assignment-item {
+    background-color: #F7F6FC;
+    padding: 15px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.deadline {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.urgent {
+    background-color: #E9785E;
+    color: white;
+}
+
+.warning {
+    background-color: #FFCE68;
+    color: #333333;
+}
+
+.safe {
+    background-color: var(--secondary-color);
+    color: white;
+}
+
+
+/* =========================
+   8. Bottom Dashboard Grid
+========================= */
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.dashboard-grid .card {
+    margin-bottom: 0;
+}
+
+
+/* =========================
+   9. GPA Calculator
+========================= */
+
+.grades-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.grade-item {
+    background-color: #F7F6FC;
+    padding: 14px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.grade-item strong {
+    font-size: 16px;
+}
+
+.gpa-result {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.gpa-result p {
+    font-size: 15px;
+}
+
+.gpa-result h3 {
+    font-size: 48px;
+    color: var(--primary-color);
+    line-height: 1.2;
+}
+
+
+/* =========================
+   10. Notes
+========================= */
+
+.notes-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.notes-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.note-item {
+    background-color: #FFFBE8;
+    padding: 13px;
+    border-radius: 9px;
+    font-size: 14px;
+}
+
+
+/* =========================
+   11. Footer
+========================= */
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    color: var(--gray-color);
+    font-size: 14px;
+}
+
+
+/* =========================
+   12. Responsive Design
+========================= */
+
+@media (max-width: 768px) {
+
+    .header .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .schedule-table td {
+        font-size: 12px;
+        padding: 12px 6px;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .navbar {
+        gap: 12px;
+    }
+
+    .navbar a {
+        font-size: 13px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    .schedule-form,
+    .assignment-form {
+        grid-template-columns: 1fr;
+    }
+
+    .assignment-item {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .schedule-table {
+        min-width: 550px;
+    }
+
+}
+
+/* <!-- additional ideas --> */
+.message {
+    margin-bottom: 15px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.message.error {
+    color: #E74C3C;
+}
+
+.message.success {
+    color: #00B8A9;
+}

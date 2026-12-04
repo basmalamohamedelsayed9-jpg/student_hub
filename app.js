@@ -163,5 +163,5 @@ scheduleData.forEach(function(item) {
     }
 
 });
-console.log("ok")
+
 

@@ -52,7 +52,21 @@ function renderAssignments() {
             dateSpan.textContent = days + " days left"
             dateSpan.classList = "deadline safe"
         }
-
+        let deleteBtn = document.createElement("button")
+        deleteBtn.innerHTML = `<i class="fa-solid fa-trash"></i>`;
+          deleteBtn.classList.add("delete-btn");
+          deleteBtn.classList.add("dl_two");
+        // deleteBtn.textContent = "Delete"
+        deleteBtn.addEventListener("click", function () {
+            assignmentsData = assignmentsData.filter(function (saved) {
+                return saved !== item
+            })
+            localStorage.setItem("assignments", JSON.stringify(assignmentsData))
+            renderAssignments()
+        })
+        
+       
+        task.append(taskSpan, dateSpan, deleteBtn)
         task.append(taskSpan, dateSpan)
         assignments_list.append(task)
     })

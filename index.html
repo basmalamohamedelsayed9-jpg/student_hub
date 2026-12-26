@@ -219,40 +219,38 @@
         </section>
 
 
-        <!-- Bottom Dashboard Grid -->
-        <div class="dashboard-grid">
+<section class="card gpa-section" id="gpa">
 
-            <!-- GPA Calculator -->
-            <section class="card gpa-section" id="gpa">
+    <h2>GPA Calculator</h2>
 
-                <h2>GPA Calculator</h2>
+    <div class="gpa-form">
+        <input type="text" id="gpaSubject" placeholder="Subject">
+        <input type="number" id="gpaHours" min="1" max="6" placeholder="Hours">
+        <select id="gpaGrade">
+            <option value="4.0">A</option>
+            <option value="3.7">A-</option>
+            <option value="3.3">B+</option>
+            <option value="3.0">B</option>
+            <option value="2.7">B-</option>
+            <option value="2.3">C+</option>
+            <option value="2.0">C</option>
+            <option value="1.7">C-</option>
+            <option value="1.3">D+</option>
+            <option value="1.0">D</option>
+            <option value="0">F</option>
+        </select>
+        <button id="addCourseBtn">+ Add</button>
+        <div class="message"></div>
+    </div>
 
-                <div class="grades-list">
+    <ul id="coursesList" class="grades-list"></ul>
 
-                    <div class="grade-item">
-                        <span>Math</span>
-                        <strong>A (4.0)</strong>
-                    </div>
+    <div class="gpa-result">
+        <p>Your GPA</p>
+        <h3><span id="gpaResult">0.00</span></h3>
+    </div>
 
-                    <div class="grade-item">
-                        <span>Web Dev</span>
-                        <strong>B+ (3.3)</strong>
-                    </div>
-
-                    <div class="grade-item">
-                        <span>Database</span>
-                        <strong>A- (3.7)</strong>
-                    </div>
-
-                </div>
-
-                <div class="gpa-result">
-                    <p>Your GPA</p>
-                    <h3>3.67</h3>
-                </div>
-
-            </section>
-
+</section>
 
             <!-- Notes Section -->
             <section class="card notes-section" id="notes">

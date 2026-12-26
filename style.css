@@ -387,7 +387,44 @@ textarea {
 .grade-item strong {
     font-size: 16px;
 }
+.gpa-form {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
 
+.gpa-form input,
+.gpa-form select {
+    flex: 1;
+    min-width: 150px;
+    padding: 12px 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+.gpa-form input:focus,
+.gpa-form select:focus {
+    border-color: #8B5CF6;
+}
+
+.gpa-form button {
+    padding: 12px 24px;
+    background: #8B5CF6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.gpa-form button:hover {
+    background: #7C3AED;
+}
 .gpa-result {
     text-align: center;
     margin-top: 15px;
@@ -402,8 +439,173 @@ textarea {
     color: var(--primary-color);
     line-height: 1.2;
 }
+.grades-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
 
+.grades-list li {
+    display: flex;
+    align-items: center;
+    padding: 14px 18px;
+    margin-bottom: 12px;
+    background-color: #f7f6fc;
+    border-radius: 10px;
+    gap: 10px;
+}
+.grades-list .delete-btn {
+    margin-left: auto;
+    border: none;
+    background: transparent;
+    color: #aaa;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 8px;
+    transition: 0.3s;
+}
 
+.grades-list .delete-btn:hover {
+    color: #e76f6f;
+}
+.gpa-form {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.gpa-form input,
+.gpa-form select {
+    flex: 1;
+    min-width: 150px;
+    padding: 12px 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+    background: #fff;
+    outline: none;
+    transition: 0.3s;
+}
+
+.gpa-form input:focus,
+.gpa-form select:focus {
+    border-color: #8B5CF6;
+    box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.1);
+}
+
+.gpa-form button {
+    padding: 12px 25px;
+    background: #8B5CF6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.gpa-form button:hover {
+    background: #7C3AED;
+    transform: translateY(-2px);
+}
+.grades-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 22px;
+}
+
+.course-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 18px;
+    margin-bottom: 12px;
+    background: #F7F6FC;
+    border-radius: 10px;
+    border: 1px solid #eee;
+    transition: 0.3s;
+}
+
+.course-item:hover {
+    background: #F1EFFB;
+    transform: translateX(3px);
+}
+
+.course-subject {
+    flex: 1;
+    font-size: 15px;
+    font-weight: 600;
+    color: #1E293B;
+}
+
+.course-hours {
+    font-size: 13px;
+    color: #64748B;
+    background: #EAE8F5;
+    padding: 7px 12px;
+    border-radius: 7px;
+    white-space: nowrap;
+}
+
+.course-grade {
+    min-width: 45px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 700;
+    color: #8B5CF6;
+    background: #EDE9FE;
+    padding: 7px 10px;
+    border-radius: 7px;
+}
+
+.course-item .delete-btn {
+    margin-left: 8px;
+    padding: 8px;
+    border: none;
+    background: transparent;
+    color: #A1A1AA;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.course-item .delete-btn:hover {
+    color: #EF4444;
+}
+@media (max-width: 600px) {
+    .gpa-form {
+        flex-direction: column;
+    }
+
+    .gpa-form input,
+    .gpa-form select,
+    .gpa-form button {
+        width: 100%;
+    }
+
+    .course-item {
+        gap: 8px;
+        padding: 12px;
+    }
+
+    .course-subject {
+        font-size: 13px;
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .course-hours {
+        font-size: 11px;
+        padding: 6px;
+    }
+
+    .course-grade {
+        min-width: 35px;
+        font-size: 12px;
+    }
+}
 /* =========================
    10. Notes
 ========================= */

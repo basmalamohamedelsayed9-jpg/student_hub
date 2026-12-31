@@ -5,6 +5,7 @@ let gpaGrade = document.getElementById("gpaGrade");
 let addCourseBtn = document.getElementById("addCourseBtn");
 let coursesList = document.getElementById("coursesList");
 let gpaResult = document.getElementById("gpaResult");
+let courses = JSON.parse(localStorage.getItem("courses")) || []
 function calculateGPA() {
     let totalHours = 0
     let totalPoints = 0
@@ -23,26 +24,27 @@ function calculateGPA() {
     let gpa = totalPoints / totalHours
     gpaResult.textContent = gpa.toFixed(2)
 }
-let courses = JSON.parse(localStorage.getItem("courses")) || []
+
 addCourseBtn.addEventListener("click", function () {
     let subject = gpaSubject.value
     let hours = gpaHours.value
     let grade = gpaGrade.value
-    let message = document.querySelector(".message")
+    let message2 = document.querySelector(".message2")
     if (subject.trim() == "" || hours == "" || grade == "") {
 
-        message.textContent = `fild is empty`
+        message2.textContent = "fild is empty"
+        
 
         return
     }
     if (hours < 1 || hours > 6) {
-        message.textContent = `chosse number in range(1 : 6)`
+        message2.textContent = "chosse number in range(1 : 6)"
         return
 
     }
     let Nhours = Number(hours)
     if (!Number.isInteger(Nhours)) {
-        message.textContent = `enter an integr number`
+        message2.textContent = "enter an integr number"
         return
 
     }
@@ -75,7 +77,7 @@ function renderGpaCourses() {
 
         let subjectSpan = document.createElement("span");
         subjectSpan.classList.add("course-subject");
-        subjectSpan.textContent = ele.subject;
+        subjectSpan.textContent = `${ele.subject}`;
 
         let hoursSpan = document.createElement("span");
         hoursSpan.classList.add("course-hours");

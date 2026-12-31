@@ -574,6 +574,12 @@ textarea {
 .course-item .delete-btn:hover {
     color: #EF4444;
 }
+.message2 {
+    color: #EF4444;
+    font-size: 13px;
+    margin: 5px 0;
+    width: 100%;
+}
 @media (max-width: 600px) {
     .gpa-form {
         flex-direction: column;
@@ -723,4 +729,104 @@ textarea {
 
 .message.success {
     color: #00B8A9;
+} .notes-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.notes-form .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.notes-form label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #1E293B;
+}
+
+.notes-form select,
+.notes-form textarea {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    font-family: inherit;
+}
+
+.notes-form select:focus,
+.notes-form textarea:focus {
+    border-color: #8B5CF6;
+}
+
+.notes-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.notes-form .btn {
+    padding: 12px 20px;
+    background: #8B5CF6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.notes-form .btn:hover {
+    background: #7C3AED;
+}
+
+.notes-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.note-item {
+    position: relative;
+    background: #F7F6FC;
+    padding: 18px;
+    border-radius: 10px;
+    border: 1px solid #eee;
+}
+
+.note-item h4 {
+    color: #8B5CF6;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.note-item p {
+    color: #64748B;
+    font-size: 14px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+    margin-bottom: 25px;
+}
+
+.note-item .delete-btn {
+    position: absolute;
+    bottom: 12px;
+    right: 12px;
+    border: none;
+    background: transparent;
+    color: #A1A1AA;
+    cursor: pointer;
+    font-size: 15px;
+    padding: 5px;
+    transition: 0.3s;
+}
+
+.note-item .delete-btn:hover {
+    color: #EF4444;
 }
